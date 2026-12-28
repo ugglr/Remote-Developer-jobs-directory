@@ -47,8 +47,10 @@ Things you can do to increase your chance of success. Making an effort on these 
   <li>Agentic Engineering Jobs: https://agentic-engineering-jobs.com (job board for engineers building agentic systems — RAG, AI agents, LLM-powered products, agent orchestration)</li>
   <li>FoundRole: https://www.foundrole.com (free AI job search with a Kanban tracker and career tools)</li>
   <li>Jobs in JS: https://jobsinjs.com/remote-javascript-jobs/ (remote JavaScript jobs)</li>
-  <li>HeyRole: https://heyrole.ai/ (remote jobs with location and role filters, an AI job-search assistant, and original posting links)</li>
-  <li>EuroJobs.ai: https://eurojobs.ai/ (28,000+ IT jobs across Europe aggregated hourly from employers' own career pages - Greenhouse, Lever, Ashby, Workable; filters for remote, visa sponsorship, country and English-speaking teams)</li>
+  <li>remoteYes: https://remoteyes.io/ (remote jobs with location and role filters, an AI job-search assistant, and original posting links)</li>
+  <li>Rolumn: https://rolumn.com/jobs/remote (remote jobs from employers' own career sites, listed by country; free, no signup)</li>
+  <li>Jobs Every Hour: https://jobseveryhour.com/jobs/?remote=1&entry=1&q=developer (remote entry-level developer jobs from employers' own career pages, no account needed)</li>
+  <li>EuroJobs.ai: https://eurojobs.ai/ (IT jobs from employers' career pages, with a remote filter; Europe only)</li>
 </ul>
 
 <h2>Placement consultancies</h2>
