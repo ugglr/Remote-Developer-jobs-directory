@@ -52,6 +52,7 @@ Things you can do to increase your chance of success. Making an effort on these 
   <li>Jobs Every Hour: https://jobseveryhour.com/jobs/?remote=1&entry=1&q=developer (remote entry-level developer jobs from employers' own career pages, no account needed)</li>
   <li>EuroJobs.ai: https://eurojobs.ai/ (IT jobs from employers' career pages, with a remote filter; Europe only)</li>
   <li>TrulyRemoteWork: https://trulyremotework.com (remote jobs listed as open worldwide)</li>
+  <li>DeveloperJobs.io: https://developerjobs.io/jobs-in-remote (remote software development jobs searchable by role and location)</li>
 </ul>
 
 <h2>Placement consultancies</h2>
